@@ -1,5 +1,3 @@
-# Hey, I’m Brian Palmer 👋
-
 Founder, engineer, and systems builder.  
 I design and ship software that has to work in the real world, under load, with money, users, and regulators involved.
 
@@ -65,7 +63,7 @@ Distributed systems, SaaS architecture, microservices, event-driven design, TDD,
 
 ## 📫 Contact
 
-- 📧 brian.palmer@live.com
+- 📧 dreamsandcode@gmail.com
 
 ---
 
