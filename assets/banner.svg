@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Brian Palmer. I build software that touches real money.">
+  <style>
+    .bg { fill: #0b1020; }
+    .grid { stroke: #1c2540; stroke-width: 1; }
+    .name { font: 800 64px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f7ff; letter-spacing: -1px; }
+    .tag { font: 500 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9aa7c7; }
+    .mono { font: 600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5eead4; letter-spacing: 2px; }
+    .line { fill: none; stroke: url(#g); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
+            stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 3.2s ease-out forwards; }
+    .dot { fill: #5eead4; opacity: 0; animation: pop .4s ease-out 3s forwards, pulse 2s ease-in-out 3.4s infinite; }
+    .cursor { fill: #5eead4; animation: blink 1s steps(1) infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pop { to { opacity: 1; } }
+    @keyframes pulse { 50% { r: 11; opacity: .55; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #f6f8fc; } .grid { stroke: #e3e8f2; }
+      .name { fill: #0b1020; } .tag { fill: #4a5675; } .mono, .cursor, .dot { fill: #0d9488; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; stroke-dashoffset: 0; } .dot { animation: none; opacity: 1; } .cursor { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#6366f1"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect class="bg" width="1200" height="300" rx="18"/>
+  <g class="grid">
+    <path d="M0 75H1200M0 150H1200M0 225H1200"/>
+    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+  </g>
+  <text class="mono" x="64" y="82">FOUNDER // ENGINEER // ONTARIO, CANADA</text>
+  <text class="name" x="64" y="158">Brian Palmer</text>
+  <text class="tag" x="64" y="204">I build software that touches real money.</text>
+  <rect class="cursor" x="534" y="184" width="12" height="26" rx="2"/>
+  <path class="line" d="M640 240 L700 228 L750 236 L800 205 L850 214 L900 170 L950 182 L1000 130 L1050 142 L1100 92 L1140 70"/>
+  <circle class="dot" cx="1140" cy="70" r="7"/>
+</svg>
