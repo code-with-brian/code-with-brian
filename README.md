@@ -75,7 +75,6 @@ I'm building all of it, end to end:
 | | Project | What it is |
 |---|---|---|
 | 🎮 | **[Live demos](https://code-with-brian.github.io)** | Interactive demos you can try right in your browser |
-| ✍️ | **[Frugal Thinker](https://github.com/code-with-brian/frugal-thinker)** | My Astro blog on money, fitness and everyday wins |
 | 🚴 | **[strava-api-sync](https://github.com/code-with-brian/strava-api-sync)** | Go app that syncs Strava activity into SQLite to power the blog |
 | 🪝 | **[clerk-turso-webhook-handler](https://github.com/code-with-brian/clerk-turso-webhook-handler)** | Go service that gives every new Clerk org its own Turso database |
 
